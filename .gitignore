@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.log
+
+# MuJoCo
+*.mjb
+*.npz
+runs/
+videos/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Firmware (generated)
+firmware/Core/build/
+firmware/Core/Debug/
