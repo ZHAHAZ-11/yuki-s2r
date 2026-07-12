@@ -49,3 +49,4 @@ MuJoCo Simulation ──RL Training──> Policy ──> Domain Randomization �
 ## License
 
 MIT
+# WSL check
